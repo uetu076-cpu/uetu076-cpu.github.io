@@ -4,6 +4,8 @@ asa-uploader は、YouTube チャンネル「Rio chill pop mix」の運営者が
 
 asa-uploader is a private tool used only by the owner of the YouTube channel "Rio chill pop mix" to upload videos to that channel and schedule their publication. It is not offered to anyone else.
 
-チャンネル / Channel: [Rio chill pop mix](https://www.youtube.com/channel/UClZ_nbeTEnawRV9nnyIfYRQ)
+**This tool uses YouTube API Services.** / このツールは YouTube API サービスを利用しています。 [YouTube Terms of Service](https://www.youtube.com/t/terms) · [Google Privacy Policy](https://policies.google.com/privacy)
 
-[プライバシーポリシー / Privacy Policy](privacy.html)
+チャンネル / Channel: [Rio chill pop mix on YouTube](https://www.youtube.com/channel/UClZ_nbeTEnawRV9nnyIfYRQ)
+
+[プライバシーポリシー / Privacy Policy](privacy.html) · [利用規約 / Terms of Service](terms.html)
